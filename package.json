@@ -1,0 +1,17 @@
+{
+  "name": "battle-privs-online",
+  "version": "1.0.0",
+  "description": "Servidor em tempo real (WebSocket) para o jogo Battle Privs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
